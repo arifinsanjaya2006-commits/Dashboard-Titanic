@@ -1,0 +1,7 @@
+
+streamlit
+pandas
+matplotlib
+altair
+plotly
+scikit-learn
